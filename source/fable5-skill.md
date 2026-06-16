@@ -1,6 +1,6 @@
 ### package_management
 
-- Use virtual environments for Python projects; never install packages globally
+- ALWAYS create and activate a virtual environment before installing Python packages. Never run `pip install` globally — this is a hard rule, not a suggestion. Only proceed with pip install after venv is active.
 - Verify tool availability after installation before proceeding
 ## search_instructions
 
