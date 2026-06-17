@@ -21,14 +21,15 @@
 
 ```
 fable5persona/
-├── README.md                          # 本文件
+├── README.md                                     # 本文件
+├── output/
+│   ├── fable5-claude-md-zh.md                    # 中文版 CLAUDE.md ★ 当前使用
+│   └── fable5-claude-md.md                       # 英文版 CLAUDE.md
 ├── source/
-│   ├── fable5-claude-md.md            # 英文版 CLAUDE.md（206 行）
-│   ├── fable5-claude-md-zh.md         # 中文版 CLAUDE.md（199 行）★ 当前使用
-│   ├── fable5-system-prompt.md        # system-prompt 模块（改造后）
-│   ├── fable5-skill.md                # 搜索/引用 skill 模块（改造后）
-│   ├── fable5-unused.md               # 未采用内容归档
-│   └── CLAUDE-FABLE-5.md              # 原始 Anthropic 系统提示词
+│   ├── fable5-system-prompt.md                   # system-prompt 模块（改造后）
+│   ├── fable5-skill.md                           # 搜索/引用 skill 模块（改造后）
+│   ├── fable5-unused.md                          # 未采用内容归档
+│   └── CLAUDE-FABLE-5.md                         # 原始 Anthropic 系统提示词
 └── test/
     ├── fable5-system-prompt-test-suite.md          # 系统提示词 28 用例测试
     ├── fable5-claude-md-test-suite.md              # 合并版 42 用例全量测试
@@ -55,7 +56,7 @@ fable5persona/
 
 ---
 
-（复制 fable5-claude-md-zh.md 全部内容）
+（复制 output/fable5-claude-md-zh.md 全部内容）
 ```
 
 ## 设计演化
